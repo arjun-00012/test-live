@@ -1,0 +1,20 @@
+# Django-specific junk
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+__pycache__/
+*.pyc
+
+# Environment / Secrets
+.env
+.venv/
+venv/
+ENV/
+
+# Static files (collected on the server, not needed in Git)
+staticfiles/
+
+# OS specific files
+.DS_Store
+Thumbs.db
